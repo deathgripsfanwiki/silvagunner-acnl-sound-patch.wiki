@@ -1,5 +1,7 @@
 This will be updated when new releases are made.
 
+# Events & Such
+
 [Re-Tail](https://www.youtube.com/watch?v=BlMfUtkLpSg)
 
 [Town Hall](https://www.youtube.com/watch?v=3t6UMK6l8nM)
@@ -11,6 +13,12 @@ This will be updated when new releases are made.
 [Kapp'n's Song](https://www.youtube.com/watch?v=cpfgLiPYWV0)
 
 [Bunny Day (Easter)](https://www.youtube.com/watch?v=h4e4ZJd6JUg)
+
+[K.K. House (Aircheck)](https://www.youtube.com/watch?v=r3sjFVuNCd4)
+
+[K.K. Lo-Fi (Aircheck)](https://www.youtube.com/watch?v=o0-z6hw1b-s)
+
+# Times
 
 [1AM](https://www.youtube.com/watch?v=JE_VG5wHfTA)
 
@@ -24,9 +32,6 @@ This will be updated when new releases are made.
 
 [1PM](https://www.youtube.com/watch?v=xKjAyn11Hts)
 
-[K.K. House (Aircheck)](https://www.youtube.com/watch?v=r3sjFVuNCd4)
-
-[K.K. Lo-Fi (Aircheck)](https://www.youtube.com/watch?v=o0-z6hw1b-s)
 
 # 5PM
 
