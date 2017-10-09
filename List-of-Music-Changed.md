@@ -38,8 +38,8 @@ _or_
 
 # 7PM
 
-[7PM (Beta Mix)](https://www.youtube.com/watch?v=aif55EcIUiA)
+[7PM](https://www.youtube.com/watch?v=07CsU0PPlGw)
 
 _or_
 
-[7PM](https://www.youtube.com/watch?v=07CsU0PPlGw)
+[7PM (Beta Mix)](https://www.youtube.com/watch?v=aif55EcIUiA)
