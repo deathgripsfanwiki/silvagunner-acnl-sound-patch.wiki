@@ -1,6 +1,6 @@
 This will be updated when new releases are made.
 
-# Events & Such
+# Locations & Such
 
 [Re-Tail](https://www.youtube.com/watch?v=BlMfUtkLpSg)
 
