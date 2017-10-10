@@ -32,17 +32,8 @@ This will be updated when new releases are made.
 
 [1PM](https://www.youtube.com/watch?v=xKjAyn11Hts)
 
-
-# 5PM
-
 [5PM](https://www.youtube.com/watch?v=9eMphjpqE9w)
-
-_or_
-
-[5PM (OST)](https://www.youtube.com/watch?v=Y8_FKs5tIXs)
-
-# 7PM
-
+# x
 [7PM](https://www.youtube.com/watch?v=07CsU0PPlGw)
 
 _or_
