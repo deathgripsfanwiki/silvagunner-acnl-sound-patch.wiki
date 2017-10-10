@@ -18,6 +18,8 @@ This will be updated when new releases are made.
 
 .[K.K. Lo-Fi (Aircheck)](https://www.youtube.com/watch?v=o0-z6hw1b-s)
 
+[K.K. Intro](https://www.youtube.com/watch?v=v4Kh_QGF_lM)
+
 # Times
 
 [1AM](https://www.youtube.com/watch?v=JE_VG5wHfTA)
