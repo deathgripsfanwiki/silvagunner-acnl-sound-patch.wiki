@@ -20,6 +20,8 @@ This will be updated when new releases are made.
 
 [K.K. Intro](https://www.youtube.com/watch?v=v4Kh_QGF_lM)
 
+[Title](https://www.youtube.com/watch?v=R-pUOE2e20E)
+
 # Times
 
 [1AM](https://www.youtube.com/watch?v=JE_VG5wHfTA)
