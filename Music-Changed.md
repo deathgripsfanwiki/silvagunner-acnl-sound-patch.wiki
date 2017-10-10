@@ -28,10 +28,10 @@ This will be updated when new releases are made.
 
 [9AM](https://www.youtube.com/watch?v=oXOgq5IUjHU)
 
-[11PM](https://www.youtube.com/watch?v=mnKE1MxjedU)
-
 [1PM](https://www.youtube.com/watch?v=xKjAyn11Hts)
 
 [5PM](https://www.youtube.com/watch?v=9eMphjpqE9w)
 
 [7PM (Beta Mix)](https://www.youtube.com/watch?v=aif55EcIUiA)
+
+[11PM](https://www.youtube.com/watch?v=mnKE1MxjedU)
