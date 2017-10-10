@@ -33,9 +33,5 @@ This will be updated when new releases are made.
 [1PM](https://www.youtube.com/watch?v=xKjAyn11Hts)
 
 [5PM](https://www.youtube.com/watch?v=9eMphjpqE9w)
-# x
-[7PM](https://www.youtube.com/watch?v=07CsU0PPlGw)
-
-_or_
 
 [7PM (Beta Mix)](https://www.youtube.com/watch?v=aif55EcIUiA)
