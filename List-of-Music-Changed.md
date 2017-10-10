@@ -6,17 +6,17 @@ This will be updated when new releases are made.
 
 [Town Hall](https://www.youtube.com/watch?v=3t6UMK6l8nM)
 
-[Harvest Festival](https://www.youtube.com/watch?v=EJ9nUNsaRg0)
+.[Harvest Festival](https://www.youtube.com/watch?v=EJ9nUNsaRg0)
 
 [GracieGrace](https://www.youtube.com/watch?v=YKTBdI8V30s)
 
-[Kapp'n's Song](https://www.youtube.com/watch?v=cpfgLiPYWV0)
+.[Kapp'n's Song](https://www.youtube.com/watch?v=cpfgLiPYWV0)
 
 [Bunny Day (Easter)](https://www.youtube.com/watch?v=h4e4ZJd6JUg)
 
-[K.K. House (Aircheck)](https://www.youtube.com/watch?v=r3sjFVuNCd4)
+.[K.K. House (Aircheck)](https://www.youtube.com/watch?v=r3sjFVuNCd4)
 
-[K.K. Lo-Fi (Aircheck)](https://www.youtube.com/watch?v=o0-z6hw1b-s)
+.[K.K. Lo-Fi (Aircheck)](https://www.youtube.com/watch?v=o0-z6hw1b-s)
 
 # Times
 
