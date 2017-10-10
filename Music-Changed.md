@@ -20,7 +20,7 @@ This will be updated when new releases are made.
 
 [K.K. Intro](https://www.youtube.com/watch?v=v4Kh_QGF_lM)
 
-[Title](https://www.youtube.com/watch?v=R-pUOE2e20E)
+[Title](https://www.youtube.com/watch?v=XWZ3APNU8LI)
 
 # Times
 
